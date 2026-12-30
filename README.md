@@ -50,9 +50,9 @@ I'm also passionate about volunteering and giving something back to the communit
 
 ### 🌍 Languages
 
-- 🇩🇪 German — native
+- 🇩🇪 German - native
 - 🇬🇧 English
-- 🇳🇱 Dutch — in progress
+- 🇳🇱 Dutch - in progress
 
 ---
 
